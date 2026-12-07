@@ -42,7 +42,7 @@ jobs:
           # Snapshot repo ini hanya berisi file teks (ikon PNG/MP3/JPG tidak bisa
           # di-push via MCP). Ambil aset biner dari repo upstream (publik) langsung.
           git clone --depth 1 https://github.com/aryarifki/MAAM.git /tmp/upstream-maam
-          cp -r /tmp/upstream-maam/src-tauri/icons src-tauri/icons
+          cp -r /tmp/upstream-maam/src-tauri/icons/. src-tauri/icons/
           cp -r /tmp/upstream-maam/public/. public/ 2>/dev/null || true
           ls src-tauri/icons/icon.png src-tauri/icons/android
       - name: Verify version consistency
